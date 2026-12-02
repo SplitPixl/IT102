@@ -5,7 +5,7 @@ let inventory = ["apple", "banana", "carrot", "dill", "eggplant", "gourd"];
 console.log("Store Inventory:")
 
 // loop starting at 0, incrementing i as long as it's less than the number of items in our inventory
-for (i = 0; i < inventory.length; i++) {
+for (let i = 0; i < inventory.length; i++) {
     // write the "i"th item to the console
     console.log(inventory[i]);
 }
