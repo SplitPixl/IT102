@@ -7,9 +7,9 @@ function onSubmitStudentData() {
     let favLang = document.getElementById("student.fav-lang").value
 
     // put data in the document
-    document.getElementById("output.first-name").innerText = firstName
-    document.getElementById("output.last-name").innerText = lastName
-    document.getElementById("output.fav-lang").innerHTML = favLang
+    document.getElementById("output.first-name").textContent = firstName
+    document.getElementById("output.last-name").textContent = lastName
+    document.getElementById("output.fav-lang").textContent = favLang
 
     // hey, we actually gotta show our output right?
     document.getElementById("output").classList.remove("hidden")
