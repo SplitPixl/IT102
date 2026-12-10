@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Information</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Student Information</h1>
+
+    <p>Input the student information below.</p>
+
+    <!-- we makin a form to be flexing, both with styles and skills... -->
+    <form id="student" action="#">
+        <!-- the "for" attrib links it to the actual input. lets you click the label to edit, and is nice for accessibility. -->
+        <label for="student.first-name">First Name</label>
+        <input type="text" placeholder="John" id="student.first-name" />
+        <br>
+        <!-- also out of scope for this class, but using fairly standard object.attribute naming convention for my elements. easier to think about later. -->
+        <label for="student.last-name">Last Name</label>
+        <input type="text" placeholder="Doe" id="student.last-name" />
+        <br>
+        <!-- this naming convention will probably break things if i wanted use stuff like document.querySelector() or jQuery but like, i can just make the . into _ and who even uses jQuery anymore?? -->
+        <label for="student.fav_lang">Favorite Language</label>
+        <input type="text" placeholder="x86 Assembly" id="student.fav-lang" />
+        <br>
+        <!-- send it! full send!!! -->
+        <button type="submit" id="student.update">Submit</button>
+    </form>
+
+    <br>
+    <br>
+
+    <!-- hidden is a css class that will hide the output until the form is submitted -->
+    <div class="student-data hidden" id="output">
+        <h1>Submitted Information</h1>
+        <p>
+            <b>First Name:</b> <span id="output.first-name"></span>
+        </p>
+        <p>
+            <b>Last Name:</b> <span id="output.last-name"></span>
+        </p>
+        <p>
+            <b>Favorite Language:</b> <span id="output.fav-lang"></span>
+        </p>
+    </div>
+
+</body>
+
+<script src="script.js"></script>
+
+</html>

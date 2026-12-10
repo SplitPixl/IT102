@@ -1,0 +1,43 @@
+/* base styles */
+
+html {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+/* actually hide hidden elements */
+
+.hidden {
+    display: none;
+}
+
+/* form styles */
+
+form {
+    display: flex;
+    flex-direction: column;
+    /* too wide! */
+    max-width: 600px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    padding: 6pt;
+}
+
+button {
+    padding: 6pt;
+}
+
+/* output styles */
+
+#output {
+    background-color: rgba(67, 124, 231, 0.25);
+    border-left: 3pt solid rgb(67, 124, 231);
+    border-radius: 2pt;
+    padding: 1pt 12pt;
+    max-width: 600px;
+}
